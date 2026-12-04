@@ -1082,6 +1082,7 @@ local MUTATIONS = {
     "Aurora",
     "Binary",
     "Bloodmoon",
+    "Birthday",
     "Color Burn",
     "Corrupt",
     "Cosmic",
